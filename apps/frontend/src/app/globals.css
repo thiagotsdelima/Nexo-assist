@@ -15,15 +15,15 @@
   --bg-button: #0062c4;
   --success: #00bd6b;
   --hover-menu: #0285f7;
-  --popover: #946300;
-  --popover-foreground: #f5a300;
-  --box: #dce9f7;
-  --box-one: #f5e2d3;
-  --box-tree: #e6e1f7;
-  --box-four: #ddf0e5;
-  --box-five: #f7e1e6;
-  --box-sex: #e6e9ed;
-  --box-seven: #faeecf;
+  --tag: #946300;
+  --tag-foreground: #f5a300;
+  --avatar-blue: #dce9f7;
+  --avatar-orange: #f5e2d3;
+  --avatar-purple: #e6e1f7;
+  --avatar-green: #ddf0e5;
+  --avatar-pink: #f7e1e6;
+  --avatar-slate: #e6e9ed;
+  --avatar-amber: #faeecf;
   --destructive: #c4161b;
   --point-off: #1b2430;
 }
@@ -33,6 +33,29 @@
   --color-foreground: var(--foreground);
   --font-news: var(--font-newsreader);
   --font-schibsted: var(--font-schibsted-grotesk);
+  --color-bg-chat: var(--bg-chat);
+  --color-bg-primary: var(--bg-primary);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-link: var(--link);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-bg-button: var(--bg-button);
+  --color-success: var(--success);
+  --color-hover-menu: var(--hover-menu);
+  --color-tag: var(--tag);
+  --color-tag-foreground: var(--tag-foreground);
+  --color-avatar-blue: var(--avatar-blue);
+  --color-avatar-orange: var(--avatar-orange);
+  --color-avatar-purple: var(--avatar-purple);
+  --color-avatar-green: var(--avatar-green);
+  --color-avatar-pink: var(--avatar-pink);
+  --color-avatar-slate: var(--avatar-slate);
+  --color-avatar-amber: var(--avatar-amber);
+  --color-destructive: var(--destructive);
+  --color-point-off: var(--point-off);
 }
 
 @media (prefers-color-scheme: dark) {

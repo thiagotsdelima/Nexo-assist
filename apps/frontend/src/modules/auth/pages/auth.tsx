@@ -1,4 +1,4 @@
-import AuthComponent from "../components/auth.component";
+import AuthComponent from "../components/auth";
 
 export default function AuthPage() {
   return <AuthComponent />;
