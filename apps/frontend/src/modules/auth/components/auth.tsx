@@ -1,6 +1,7 @@
+import { Separator } from "@/components/ui/separator";
 import Image from "next/image";
 
-export default function AuthComponent() {
+export default function Auth() {
   return (
     <div className="min-h-screen flex">
       <div className="flex-1 flex-col bg-primary font-schibsted pl-[64px]">
@@ -29,10 +30,24 @@ export default function AuthComponent() {
             className="mt-16 ml-14"
           />
         </main>
-        <footer className="text-white">
-          <div>8 s</div>
-          <div>72%</div>
-          <div>6</div>
+        <footer className="text-white w-[800px] flex flex-col gap-6 mt-28 ml-20">
+          <Separator className="bg-secondary" />
+          <div className="flex w-full justify-between gap-6">
+            <div>
+              <text>8 s</text>
+              <p>primeira resposta em média</p>
+            </div>
+            <Separator orientation="vertical" className="h-12 bg-secondary" />
+            <div>
+              <text>72%</text>
+              <p>esolvido sem fila</p>
+            </div>
+            <Separator orientation="vertical" className="h-12 bg-secondary" />
+            <div>
+              <text>6</text>
+              <p>analista online agora</p>
+            </div>
+          </div>
         </footer>
       </div>
       <div className="w-full md:w-200 md:shrink-0 flex items-start lg:items-center justify-center"></div>

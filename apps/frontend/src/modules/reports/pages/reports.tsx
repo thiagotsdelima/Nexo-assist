@@ -1,5 +1,5 @@
-import ReportsComponent from "../components/reports";
+import Reports from "../components/reports";
 
 export default function ReportsPage() {
-  return <ReportsComponent />;
+  return <Reports />;
 }

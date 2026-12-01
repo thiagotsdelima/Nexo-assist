@@ -5,15 +5,17 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
+  --background: #ffffff;
+  --foreground: #171717;
   --bg-chat: #edf1f5;
   --bg-primary: #ffffff;
-  --primary: oklch(0.205 0 0);
-  --secondary: oklch(0.97 0 0);
+  --primary: #1b2430;
+  --secondary: #5c6573;
   --bg-secondary: #1b2430;
-  --secondary-foreground: oklch(0.205 0 0);
+  --secondary-foreground: #1b2430;
   --link: #006ac7;
-  --muted: oklch(0.97 0 0);
-  --accent: oklch(0.97 0 0);
+  --muted: #5c6573;
+  --accent: #3e4757;
   --bg-button: #0062c4;
   --success: #00bd6b;
   --hover-menu: #0285f7;
@@ -26,10 +28,8 @@
   --avatar-pink: #f7e1e6;
   --avatar-slate: #e6e9ed;
   --avatar-amber: #faeecf;
-  --destructive: oklch(0.577 0.245 27.325);
+  --destructive: #c4161b;
   --point-off: #1b2430;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);

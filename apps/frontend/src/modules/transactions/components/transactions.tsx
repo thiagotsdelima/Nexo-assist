@@ -1,3 +1,3 @@
-export default function TransactionsComponent() {
+export default function Transactions() {
   return <h1>Transactions Component</h1>;
 }
