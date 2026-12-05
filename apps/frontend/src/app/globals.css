@@ -9,6 +9,7 @@
   --foreground: #171717;
   --bg-chat: #edf1f5;
   --bg-primary: #ffffff;
+  --separator: #e6e8ed;
   --primary: #1b2430;
   --secondary: #5c6573;
   --bg-secondary: #1b2430;
@@ -64,6 +65,7 @@
   --color-foreground: var(--foreground);
   --color-bg-chat: var(--bg-chat);
   --color-bg-primary: var(--bg-primary);
+  --color-separator: var(--separator);
   --color-primary: var(--primary);
   --color-secondary: var(--secondary);
   --color-bg-secondary: var(--bg-secondary);
