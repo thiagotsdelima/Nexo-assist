@@ -1,0 +1,236 @@
+export const errorMessagesPt = {
+  ADMIN_PERMISSION_REQUIRED: "Apenas administradores podem realizar esta ação.",
+  ADMIN_REQUIRED: "Você precisa ser administrador para realizar esta ação.",
+  ACCOUNT_NOT_FOUND: "Conta não encontrada.",
+  AUTH_ADMIN_REQUIRED:
+    "Você precisa ser administrador para realizar esta ação.",
+  AUTH_FIND_ALL_USERS_ERROR:
+    "Não foi possível carregar a lista de usuários no momento.",
+  AUTH_FIND_PASSWORD_HASH_ERROR:
+    "Não foi possível localizar a senha do usuário no momento.",
+  AUTH_FIND_USER_BY_EMAIL_ERROR:
+    "Não foi possível buscar o usuário por e-mail no momento.",
+  AUTH_FIND_USER_BY_ID_ERROR:
+    "Não foi possível buscar o usuário por identificador no momento.",
+  AUTH_PASSWORD_CREATE_ERROR:
+    "Não foi possível salvar a senha do usuário no momento.",
+  AUTH_PASSWORD_FIND_ACTIVE_ERROR:
+    "Não foi possível localizar a senha ativa do usuário no momento.",
+  AUTH_PASSWORD_FIND_RECENT_ERROR:
+    "Não foi possível consultar o histórico recente de senhas no momento.",
+  AUTH_USER_CREATE_ERROR: "Não foi possível criar o usuário no momento.",
+  AUTH_USER_DELETE_ERROR: "Não foi possível excluir o usuário no momento.",
+  AUTH_USER_EXISTS_QUERY_ERROR:
+    "Não foi possível verificar a existência do usuário no momento.",
+  AUTH_USER_FIND_BY_EMAIL_ERROR:
+    "Não foi possível carregar o usuário pelo e-mail informado.",
+  AUTH_USER_FIND_BY_ID_ERROR: "Não foi possível carregar o usuário informado.",
+  AUTH_USER_UPDATE_ERROR: "Não foi possível atualizar o usuário no momento.",
+  BRAND_HAS_PRODUCTS: "Marca possui produtos cadastrados",
+  BRAND_NAME_ALREADY_EXISTS: "Já existe uma marca com este nome.",
+  BRAND_NOT_FOUND: "Marca não encontrada.",
+  BRAND_SLUG_ALREADY_EXISTS: "Já existe uma marca com este slug.",
+  CART_ALREADY_EXISTS: "Você já tem um carrinho.",
+  CART_ITEMS_LIMIT_EXCEEDED: "O carrinho aceita até 50 produtos diferentes.",
+  CART_ITEM_DUPLICATED: "O produto já está no carrinho.",
+  CART_ITEM_QUANTITY_EXCEEDED: "Limite de 99 unidades por produto.",
+  CART_ITEM_QUANTITY_INVALID: "Quantidade inválida.",
+  CART_NOT_FOUND: "Carrinho não encontrado.",
+  CART_PRODUCT_NOT_FOUND: "Produto indisponível.",
+  CART_USER_NOT_FOUND: "Usuário do carrinho não encontrado.",
+  CATEGORY_ALIAS_ALREADY_EXISTS: "Já existe uma categoria com este alias.",
+  CATEGORY_CREATE_BATCH_ERROR:
+    "Não foi possível criar o lote de categorias no momento.",
+  CATEGORY_CREATE_ERROR: "Não foi possível criar a categoria no momento.",
+  CATEGORY_CYCLE:
+    "Uma categoria não pode ficar dentro dela mesma nem de uma subcategoria sua.",
+  CATEGORY_DELETE_ERROR: "Não foi possível excluir a categoria no momento.",
+  CATEGORY_FIND_BY_ID_ERROR:
+    "Não foi possível localizar a categoria informada.",
+  CATEGORY_FIND_DETAILS_BY_USER_ID_ERROR:
+    "Não foi possível carregar os detalhes das categorias deste usuário.",
+  CATEGORY_HAS_CHILDREN:
+    "Exclua ou mova as subcategorias antes de excluir esta categoria.",
+  CATEGORY_HAS_PRODUCTS: "Categoria possui produtos cadastrados",
+  CATEGORY_MAX_DEPTH_EXCEEDED:
+    "A hierarquia de categorias permite no máximo 3 níveis.",
+  CATEGORY_NOT_FOUND: "Categoria não encontrada.",
+  CATEGORY_SLUG_ALREADY_EXISTS: "Já existe uma categoria com este slug.",
+  CATEGORY_UPDATE_ERROR: "Não foi possível atualizar a categoria no momento.",
+  CPF_INVALID_CHECK_DIGIT: "CPF inválido.",
+  CPF_INVALID_FORMAT: "CPF inválido.",
+  CPF_INVALID_LENGTH: "CPF inválido.",
+  CPF_REPEATED_SEQUENCE: "CPF inválido.",
+  CREATE_BATCH_CATEGORIES_ERROR:
+    "Não foi possível cadastrar as categorias padrão no momento.",
+  CREATE_CATEGORY_ERROR: "Ocorreu um erro ao criar a categoria.",
+  CREATE_PASSWORD_ERROR: "Ocorreu um erro ao salvar a senha.",
+  CREATE_USER_ERROR: "Ocorreu um erro ao criar o usuário.",
+  CUSTOMER_ALREADY_EXISTS: "Você já tem um cadastro de cliente.",
+  CUSTOMER_CPF_ALREADY_EXISTS: "Este CPF já está cadastrado.",
+  CUSTOMER_LOCATION_INVALID: "Ponto do mapa inválido.",
+  CUSTOMER_NOT_FOUND: "Cliente não encontrado.",
+  CUSTOMER_STATE_INVALID: "UF inválida.",
+  CUSTOMER_USER_NOT_FOUND: "Usuário do cliente não encontrado.",
+  CUSTOMER_ZIP_CODE_INVALID: "CEP inválido.",
+  DB_ERROR: "Ocorreu um erro ao acessar o banco de dados.",
+  DEFAULT_CATEGORIES_DATA_INVALID:
+    "Os dados padrão de categorias estão inválidos.",
+  DEFAULT_CATEGORIES_DATA_READ_ERROR:
+    "Não foi possível ler os dados padrão de categorias.",
+  DEFAULT_API_ERROR:
+    "Ocorreu um erro inesperado na comunicação com o servidor.",
+  DELETE_CATEGORY_ERROR: "Ocorreu um erro ao excluir a categoria.",
+  DELETE_USER_ERROR: "Ocorreu um erro ao excluir o usuário.",
+  DELIVERY_RADIUS_INVALID:
+    "O raio deve ser um número inteiro entre 300 e 10.000 metros.",
+  EMAIL_IS_REQUIRED: "Informe um e-mail.",
+  GEOCODING_ADDRESS_NOT_FOUND: "Endereço não encontrado.",
+  GEOCODING_ADDRESS_REQUIRED: "Informe um endereço para localizar no mapa.",
+  GEOCODING_LOCATION_INVALID: "Ponto do mapa inválido.",
+  GEOCODING_UNAVAILABLE: "Busca de endereço indisponível no momento.",
+  GEO_POINT_LATITUDE_INVALID: "Latitude inválida.",
+  GEO_POINT_LONGITUDE_INVALID: "Longitude inválida.",
+  HASH_NOT_FOUND: "Hash não encontrado.",
+  INVALID_ADMIN_PASSWORD: "Senha atual do administrador inválida.",
+  INVALID_ADMIN_USER: "Usuário administrador inválido.",
+  INVALID_ALIAS: "Alias inválido.",
+  INVALID_DATE_ONLY: "Data inválida.",
+  INVALID_ARRAY: "O valor deve ser uma lista.",
+  INVALID_CATEGORY_ID: "Identificador de categoria inválido.",
+  INVALID_EMAIL: "E-mail inválido.",
+  INVALID_FINANCIAL_DIRECTION: "Direção financeira inválida.",
+  INVALID_FINANCIAL_RECORD_STATUS: "Status financeiro inválido.",
+  INVALID_HASH_PASSWORD: "Hash de senha inválido.",
+  INVALID_HEX_COLOR: "Cor hexadecimal inválida.",
+  INVALID_ID: "ID inválido. Verifique os dados e tente novamente.",
+  INVALID_ITEM: "Item inválido.",
+  INVALID_MONEY_AMOUNT: "Valor monetário inválido.",
+  INVALID_OBJECT: "O valor deve ser um objeto.",
+  INVALID_ORDER: "Ordem inválida.",
+  INVALID_PERIOD_END: "Data final inválida.",
+  INVALID_PERIOD_RANGE: "O período informado é inválido.",
+  INVALID_PERIOD_START: "Data inicial inválida.",
+  INVALID_SUBCATEGORY_ID: "Identificador de subcategoria inválido.",
+  INVALID_URL: "URL inválida.",
+  INVALID_USER: "Usuário inválido.",
+  INVALID_USER_ID: "Identificador de usuário inválido.",
+  INVALID_VALUE: "Valor inválido.",
+  MAX_ITEMS: "Máximo de {{max}} itens.",
+  MIN_ITEMS: "Mínimo de {{min}} itens.",
+  MONEY_CENTS_INVALID:
+    "Informe um valor maior que zero, com no máximo duas casas decimais.",
+  MUST_HAVE_FIRST_AND_LAST_NAME: "Informe nome e sobrenome.",
+  NAME_TOO_LONG: "O nome pode ter no máximo 100 caracteres.",
+  NAME_TOO_SHORT: "O nome precisa ter ao menos 2 caracteres.",
+  NOT_FOUND: "Registro não encontrado.",
+  NUMBER_INVALID: "Número inválido.",
+  ORDER_ALREADY_EXISTS: "Este pedido já foi registrado.",
+  ORDER_CART_EMPTY: "Seu carrinho está vazio.",
+  ORDER_CART_HAS_UNAVAILABLE_ITEMS:
+    "Remova os itens indisponíveis para confirmar o pedido.",
+  ORDER_CUSTOMER_INACTIVE: "Seu cadastro está inativo. Fale com o atendimento.",
+  ORDER_CUSTOMER_NOT_FOUND:
+    "Não encontramos seu cadastro de cliente. Preencha os dados de entrega.",
+  ORDER_CUSTOMER_REQUIRED:
+    "Preencha os dados de entrega para confirmar o pedido.",
+  ORDER_DELIVERY_ADDRESS_INVALID:
+    "O endereço de entrega está incompleto. Revise os dados de entrega.",
+  ORDER_ITEMS_LIMIT_EXCEEDED: "O pedido aceita até 50 produtos diferentes.",
+  ORDER_ITEMS_REQUIRED: "O pedido precisa ter ao menos um produto.",
+  ORDER_ITEM_DUPLICATED: "O mesmo produto aparece mais de uma vez no pedido.",
+  ORDER_ITEM_PRICE_INVALID: "Um produto do carrinho está com preço inválido.",
+  ORDER_ITEM_QUANTITY_INVALID: "Quantidade inválida em um produto do pedido.",
+  ORDER_NOT_FOUND: "Pedido não encontrado.",
+  ORDER_PRODUCT_NOT_FOUND: "Um produto do carrinho não está mais disponível.",
+  ORDER_STATUS_INVALID: "Status do pedido inválido.",
+  ORDER_STATUS_TRANSITION_INVALID:
+    "O pedido não está na etapa necessária para esta confirmação. Atualize os dados e tente novamente.",
+  ORDER_COURIER_REQUIRED: "Ative seu perfil de entregador para continuar.",
+  ORDER_COURIER_NOT_ASSIGNED:
+    "Somente o entregador que aceitou este frete pode confirmar esta etapa.",
+  ORDER_COURIER_ALREADY_ASSIGNED:
+    "Este frete já foi aceito por outro entregador.",
+  ORDER_COURIER_UNAVAILABLE:
+    "Seu perfil de entregador está inativo ou indisponível.",
+  ORDER_CONFIRMATION_FORBIDDEN:
+    "Você não tem permissão para confirmar esta etapa.",
+  ORDER_STORE_REQUIRED: "Escolha uma loja para fazer o pedido.",
+  ORDER_STORE_INACTIVE: "A loja escolhida não está disponível.",
+  ORDER_STORE_PRODUCT_MISMATCH:
+    "O carrinho contém produtos que não pertencem à loja escolhida.",
+  COURIER_PHONE_INVALID: "Informe um telefone válido com DDD.",
+  COURIER_STATUS_INVALID: "Status do entregador inválido.",
+  COURIER_NOT_FOUND: "Entregador não encontrado.",
+  COURIER_AVAILABILITY_INVALID: "Disponibilidade do entregador inválida.",
+  COURIER_UNAVAILABLE: "Seu perfil de entregador está inativo.",
+  PARENT_CATEGORY_NOT_FOUND: "Categoria pai não encontrada.",
+  PASSWORD_INVALID_FORMAT: "Formato de senha inválido.",
+  PASSWORD_MISMATCH: "Usuário ou senha incorretos.",
+  PASSWORD_NOT_FOUND: "Senha não encontrada.",
+  PASSWORD_REUSED_RECENT_PASSWORD:
+    "A nova senha não pode ser igual a uma senha usada recentemente.",
+  PASSWORD_WEAK: "A senha é muito fraca.",
+  PERSON_NAME_SURNAME_MISSING: "Informe nome e sobrenome.",
+  PERSON_NAME_TOO_LONG: "O nome é longo demais.",
+  PERSON_NAME_TOO_SHORT: "O nome é curto demais.",
+  PHONE_INVALID_FORMAT: "Telefone inválido.",
+  PHONE_INVALID_LENGTH: "Telefone inválido.",
+  PRODUCT_DESCRIPTION_TOO_LONG:
+    "A descrição do produto pode ter no máximo 5000 caracteres.",
+  PRODUCT_IMAGES_INVALID: "As imagens do produto estão em um formato inválido.",
+  PRODUCT_IMAGES_LIMIT_EXCEEDED: "O produto pode ter no máximo 10 imagens.",
+  PRODUCT_STOCK_INVALID: "Informe um estoque inteiro maior ou igual a zero.",
+  PRODUCT_LIST_PRICE_NOT_GREATER_THAN_PRICE:
+    'O preço "De:" precisa ser maior que o preço.',
+  PRODUCT_NAME_TOO_LONG: "O nome do produto pode ter no máximo 255 caracteres.",
+  PRODUCT_NAME_TOO_SHORT:
+    "O nome do produto precisa ter ao menos 3 caracteres.",
+  PRODUCT_NOT_FOUND: "Produto não encontrado.",
+  PRODUCT_SKU_ALREADY_EXISTS: "Já existe um produto com este SKU.",
+  PRODUCT_SLUG_ALREADY_EXISTS: "Já existe um produto com este slug.",
+  RECENT_PASSWORDS_ERROR: "Não foi possível consultar as senhas recentes.",
+  REQUIRED_FIELD: "Campo de preenchimento obrigatório.",
+  STRONG_PASSWORD_TOO_WEAK:
+    "A senha precisa ter ao menos 8 caracteres, com maiúscula, minúscula, número e símbolo.",
+  SHELL_CONTEXT_PROVIDER_REQUIRED:
+    "useShellContext deve ser usado dentro de <ShellProvider>.",
+  STORE_NAME_ALREADY_EXISTS: "Já existe uma loja com este nome.",
+  STORE_NOT_FOUND: "Loja não encontrada.",
+  STORE_SLUG_ALREADY_EXISTS: "Já existe uma loja com este slug.",
+  TEXT_INVALID: "Texto inválido.",
+  TEXT_TOO_LONG: "O texto passou do tamanho máximo permitido.",
+  TEXT_TOO_SHORT: "O texto não atingiu o tamanho mínimo permitido.",
+  TRANSACTION_ERROR: "Não foi possível concluir a transação.",
+  TRANSACTION_CREATE_ERROR: "Não foi possível criar a transação no momento.",
+  TRANSACTION_DELETE_ERROR: "Não foi possível excluir a transação no momento.",
+  TRANSACTION_DESCRIPTION_TOO_LONG:
+    "A descrição da transação está muito longa.",
+  TRANSACTION_DESCRIPTION_TOO_SHORT:
+    "A descrição da transação está muito curta.",
+  TRANSACTION_FIND_DETAILS_BY_USER_ID_AND_PERIOD_ERROR:
+    "Não foi possível carregar as transações do período selecionado.",
+  TRANSACTION_NOTE_TOO_LONG: "A observação da transação está muito longa.",
+  TRANSACTION_NOTE_TOO_SHORT: "A observação da transação está muito curta.",
+  TRANSACTION_NOT_FOUND: "Transação não encontrada.",
+  TRANSACTION_UPDATE_ERROR:
+    "Não foi possível atualizar a transação no momento.",
+  UNKNOWN_ERROR_CODE: "Erro desconhecido: {{code}}",
+  UPDATE_CATEGORY_ERROR: "Ocorreu um erro ao atualizar a categoria.",
+  USER_ACCESS_DENIED:
+    "Acesso negado. Você não tem permissão para realizar esta ação.",
+  USER_EMAIL_ALREADY_EXISTS: "Já existe um usuário com este e-mail.",
+  USER_EXISTS_INPUT_REQUIRED:
+    "Informe ao menos um identificador para consultar o usuário.",
+  USER_INVALID_CREDENTIALS:
+    "Credenciais inválidas. Verifique seu e-mail e senha.",
+  USER_NOT_FOUND: "Usuário não encontrado.",
+  USER_QUERY_ERROR: "Não foi possível consultar os usuários no momento.",
+  USER_UNAUTHORIZED: "Não autorizado. Faça login novamente.",
+  USER_UPDATE_EMPTY_PAYLOAD:
+    "Informe ao menos nome ou e-mail para atualizar o usuário.",
+  WEAK_PASSWORD: "A senha é muito fraca.",
+} as const;
+
+export type ErrorMessageKey = keyof typeof errorMessagesPt;
+export type ErrorMessages = Record<ErrorMessageKey, string>;
