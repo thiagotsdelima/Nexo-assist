@@ -4,8 +4,18 @@ import Paper from "./paper";
 import HeardForm from "./heard-form";
 import AuthForm from "./auth-form";
 import FooterForm from "./footer-form";
+import { AuthUser } from "../data";
 
-export default function Auth() {
+type AuthFormProps = {
+  // defaultMode?: AuthMode;
+  /** Chamado nas duas abas com o usuário autenticado e o modo que o produziu. */
+  onSignedIn: (user: AuthUser /**, mode: AuthMode*/) => void;
+};
+
+export default function Auth({
+  // defaultMode = "login",
+  onSignedIn,
+}: AuthFormProps) {
   return (
     <div className="min-h-screen flex">
       <div className="flex-1 flex-col bg-primary font-schibsted pl-16">
@@ -24,7 +34,7 @@ export default function Auth() {
           <HeardForm />
         </header>
         <main className="mt-45 w-132 m-auto mr-14">
-          <AuthForm />
+          <AuthForm onSuccess={(user) => onSignedIn(user)} />
         </main>
         <footer className="flex flex-1 items-center justify-around mt-70 m-auto font-regular text-[12.5px] text-muted">
           <FooterForm />

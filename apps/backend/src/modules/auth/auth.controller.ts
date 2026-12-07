@@ -11,14 +11,14 @@ import { DomainError, ValidationException } from '@nexo/shared';
 import { BcryptCryptoProvider } from './bcrypt.crypto';
 import { PrismaUserRepository } from './user.prisma';
 
-@Controller('')
+@Controller('auth')
 export class AuthController {
   constructor(
     private readonly cryptoProvider: BcryptCryptoProvider,
     private readonly userRepository: PrismaUserRepository,
   ) {}
 
-  @Post('/')
+  @Post('/register')
   async registerUser(@Body() body: RegisterUserInput) {
     const useCase = new RegisterUser(this.cryptoProvider, this.userRepository);
     try {
